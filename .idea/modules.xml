@@ -3,8 +3,6 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/HOSPITAL_JAVA.iml" filepath="$PROJECT_DIR$/HOSPITAL_JAVA.iml" />
-      <module fileurl="file://$USER_HOME$/Desktop/Newwwwwww/demo/demo.iml" filepath="$USER_HOME$/Desktop/Newwwwwww/demo/demo.iml" />
-      <module fileurl="file://$PROJECT_DIR$/lib/lib.iml" filepath="$PROJECT_DIR$/lib/lib.iml" />
     </modules>
   </component>
 </project>

@@ -1,4 +1,3 @@
-package ui;
 
 import javax.swing.*;
 import java.awt.*;
@@ -12,8 +11,6 @@ public class MainUI {
             return;
         }
 
-        Patients patients = new Patients(connection, new java.util.Scanner(System.in));
-        Doctors doctors = new Doctors(connection);
 
         JFrame frame = new JFrame("🏥 NT Hospital Management");
         frame.setSize(400, 400);

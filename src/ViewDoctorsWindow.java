@@ -1,29 +1,26 @@
-package ui;
+
 
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
-import java.sql.Connection;
-import java.sql.PreparedStatement;
-import java.sql.ResultSet;
+import java.sql.*;
 
-public class ViewPatientsWindow extends JFrame {
-    public ViewPatientsWindow(Connection connection) {
-        setTitle("Patient List");
+public class ViewDoctorsWindow extends JFrame {
+    public ViewDoctorsWindow(Connection connection) {
+        setTitle("Doctor List");
         setSize(500, 300);
-        String[] columns = {"ID", "Name", "Gender", "Age"};
+        String[] columns = {"ID", "Name", "Department"};
         DefaultTableModel model = new DefaultTableModel(columns, 0);
         JTable table = new JTable(model);
 
         try {
-            String query = "SELECT * FROM patients";
+            String query = "SELECT * FROM doctors";
             PreparedStatement ps = connection.prepareStatement(query);
             ResultSet rs = ps.executeQuery();
             while (rs.next()) {
                 model.addRow(new Object[]{
                         rs.getInt("id"),
                         rs.getString("name"),
-                        rs.getString("gender"),
-                        rs.getInt("age")
+                        rs.getString("dept")
                 });
             }
         } catch (Exception e) {
